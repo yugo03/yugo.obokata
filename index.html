@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScriptの練習02</title>
+</head>
+<body>
+    <!-- 
+        前回の復習
+        1. 変数 & 定数 宣言を復習
+        2. window & document をちょっと詳しく
+        3. 要素を取得する方法
+        4. 要素を操作する方法
+        5. イベント処理
+
+        今回の内容
+        1. 四則演算 (足し算、引き算、掛け算、割り算)
+
+    -->
+
+    <h1>JavaScriptの練習02</h1>
+    <div>
+        <p>
+            <span>
+                <input id="a" type="text" value="1" >
+                <span>+</span>
+                <input id="b" type="text" value="1" >
+            </span>
+            <span id="eq">=</span>
+            <span id="rs">?</span>
+        </p>
+    </div>
+    <script>
+        // ここにJSを書いていく
+        // 変数 & 定数
+        // let & const
+        // let num1 = 10;
+        // const num2 = 20;
+        // var: 無秩序なのであまり使わない
+
+        // let result;
+
+        // 演算子 (+, - *, /)
+        // 足し算 +
+        // result = 10 + 20
+        // 引き算 -
+        // result = 20 - 10
+
+        // 掛け算 *
+        // result = 1250 * 5 * 8
+
+        // 割り算 /
+        // result = 1 / 3
+        // 誤差ある
+
+        // あまりを求める %
+        // result = 10 % 3
+
+        // =を押したら
+        // =の要素を取得
+        // document(html全体)の中からidがeqの要素を取得
+        const eq = document.getElementById("eq");
+        const rs = document.getElementById("rs");
+
+        eq.onclick = function() {
+            // rs.innerHTML = 1 + 2;
+            // rs.textContent = 1 + 2;
+
+            // aの要素を取得
+            const a = document.getElementById("a");
+            const b = document.getElementById("b");
+            const aNum = Number(a.value);
+            const bNum = Number(b.value);
+
+            rs.innerText = aNum + bNum;
+        }
+
+    </script>
+</body>
+</html>
